@@ -1,0 +1,113 @@
+/* GOTHIC CYBER THEME */
+ 
+body {
+background: radial-gradient(circle at top,#1a1a1a,#000000);
+color:#e6e6e6;
+font-family: "Segoe UI", sans-serif;
+}
+ 
+/* top bars */
+ 
+.topbar, .navbar{
+background:#000000 !important;
+border-bottom:2px solid #990000;
+box-shadow:0 0 10px #ff000044;
+}
+ 
+/* navigation */
+ 
+.navbar a{
+color:#ffffff !important;
+letter-spacing:1px;
+}
+ 
+.navbar a:hover{
+color:#ff3b3b !important;
+text-shadow:0 0 6px #ff0000;
+}
+ 
+/* panels */
+ 
+.container, .boxcontainer, .panel{
+background:#111111;
+border:1px solid #550000;
+box-shadow:0 0 12px #ff000033;
+}
+ 
+/* headers */
+ 
+h1,h2,h3{
+color:#ff1a1a;
+text-shadow:0 0 8px #ff000088;
+letter-spacing:2px;
+}
+ 
+/* sub headers */
+ 
+.panel-heading{
+background:#1b1b1b !important;
+border-bottom:1px solid #770000;
+color:#ffffff !important;
+}
+ 
+/* buttons */
+ 
+.btn{
+background:#140000;
+border:1px solid #990000;
+color:white;
+box-shadow:0 0 6px #ff000055;
+}
+ 
+.btn:hover{
+background:#ff0000;
+color:white;
+box-shadow:0 0 12px #ff0000;
+}
+ 
+/* links */
+ 
+a{
+color:#ff4d4d;
+}
+ 
+a:hover{
+color:#ffffff;
+text-shadow:0 0 6px #ff0000;
+}
+ 
+/* tables */
+ 
+.table{
+background:#0d0d0d;
+border:1px solid #550000;
+}
+ 
+.table th{
+background:#1a1a1a;
+color:#ff9999;
+}
+ 
+/* cyber glow panels */
+ 
+.panel{
+box-shadow:0 0 15px #ff000044;
+}
+ 
+/* scroll bar */
+ 
+::-webkit-scrollbar{
+width:10px;
+}
+ 
+::-webkit-scrollbar-track{
+background:#050505;
+}
+ 
+::-webkit-scrollbar-thumb{
+background:#990000;
+}
+ 
+::-webkit-scrollbar-thumb:hover{
+background:#ff0000;
+}
